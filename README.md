@@ -165,8 +165,6 @@ The database connects customer, account, transaction, loan, card and district in
 - West Bohemia recorded the highest problematic loan percentage at 15.79%, while North Bohemia recorded the lowest at 1.64%.
 - Problematic loans had a higher average loan amount than non-problematic loans in the historical dataset.
 
-## Data Quality Decisions
-
 ## SQL Analysis Results
 
 ### 1. Overall Banking KPIs
@@ -194,6 +192,7 @@ The database connects customer, account, transaction, loan, card and district in
 ![Account Segmentation](results/06_account_segmentation.png)
 
 ---
+## Data Quality Decisions
 
 - Retained two potential duplicate zero-value interest transactions because duplication could not be confirmed.
 - Preserved legitimate negative account balances and zero-value transactions.
