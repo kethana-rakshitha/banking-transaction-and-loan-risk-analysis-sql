@@ -63,6 +63,9 @@ The dataset consists of eight interconnected tables.
 - Data quality and relationship validation
 
 ## Database Relationships
+![Banking Database Relationship Diagram](database_relationships.gif)
+
+*Source: Original Berka Czech Financial Dataset relationship diagram.*
 
 The database connects customer, account, transaction, loan, card and district information through shared identifiers.
 
@@ -168,11 +171,12 @@ The database connects customer, account, transaction, loan, card and district in
 - Preserved legitimate negative account balances and zero-value transactions.
 - Converted unavailable district unemployment and crime statistics into NULL values.
 - Preserved the original raw tables for traceability.
-
+  
 ## Repository Structure
 
     banking-transaction-and-loan-risk-analysis-sql/
     ├── Banking_analysis.sql
+    ├── database_relationships.gif
     └── README.md
 
 ## How to Run the Project
