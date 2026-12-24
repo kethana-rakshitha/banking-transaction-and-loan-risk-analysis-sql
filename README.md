@@ -167,17 +167,55 @@ The database connects customer, account, transaction, loan, card and district in
 
 ## Data Quality Decisions
 
+## SQL Analysis Results
+
+### 1. Overall Banking KPIs
+
+![Banking KPIs](results/01_banking_kpis.png)
+
+### 2. Year-over-Year Account Opening Growth
+
+![Account Growth](results/02_account_growth.png)
+
+### 3. Monthly Cash Flow Analysis
+
+![Monthly Cash Flow](results/03_monthly_cash_flow.png)
+
+### 4. Loan Status Distribution
+
+![Loan Status Distribution](results/04_loan_status.png)
+
+### 5. Regional Loan Risk Analysis
+
+![Regional Loan Risk](results/05_regional_loan_risk.png)
+
+### 6. High-Value Account Segmentation
+
+![Account Segmentation](results/06_account_segmentation.png)
+
+---
+
 - Retained two potential duplicate zero-value interest transactions because duplication could not be confirmed.
 - Preserved legitimate negative account balances and zero-value transactions.
 - Converted unavailable district unemployment and crime statistics into NULL values.
 - Preserved the original raw tables for traceability.
   
+
 ## Repository Structure
 
-    banking-transaction-and-loan-risk-analysis-sql/
-    ├── Banking_analysis.sql
-    ├── database_relationships.gif
-    └── README.md
+```text
+banking-transaction-and-loan-risk-analysis-sql/
+├── Banking_analysis.sql
+├── database_relationships.gif
+├── README.md
+└── results/
+    ├── 01_banking_kpis.png
+    ├── 02_account_growth.png
+    ├── 03_monthly_cash_flow.png
+    ├── 04_loan_status.png
+    ├── 05_regional_loan_risk.png
+    └── 06_account_segmentation.png
+```
 
 ## How to Run the Project
 
