@@ -17,7 +17,9 @@ The analysis covers customer demographics, account activity, transaction pattern
 
 ## Dataset
 
-**Source:** Berka Czech Financial Dataset (Real Anonymized Banking Data)
+**Source:** [1999 Czech Financial Dataset – Kaggle](https://www.kaggle.com/datasets/mariammariamr/1999-czech-financial-dataset)
+
+**Original Dataset:** Berka Czech Financial Dataset (Real Anonymized Banking Data)
 
 **Transaction period:** 1993–1998
 
